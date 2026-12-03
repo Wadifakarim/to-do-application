@@ -83,7 +83,7 @@ li {
   padding: 7px 10px;
   background: #a56c55;
 }
-@media (max-width: 400px) {
+@media (max-width: 375px) {
   .container {
     padding: 18px;
   }
